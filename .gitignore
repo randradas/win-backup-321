@@ -1,0 +1,22 @@
+# Ignore execution logs (contain local paths and file names)
+BackupLog.txt
+BackupCloudLog.txt
+*.log
+
+# Ignore generated cloud inventory catalogs (contain decrypted file listings)
+cloud_inventory.txt
+cloud_inventory.csv
+*inventory*.txt
+*inventory*.csv
+
+# Never commit rclone configuration or credential files
+rclone.conf
+*.conf
+*.key
+*.pem
+
+# Ignore drive/folder safety markers and OS metadata
+.source_drive
+.backup_target
+Thumbs.db
+Desktop.ini

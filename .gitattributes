@@ -1,0 +1,12 @@
+# Default to Linux-style LF line endings for all text files
+* text=auto eol=lf
+
+# Enforce Windows CRLF line endings for Windows Batch & PowerShell scripts
+# (Required by cmd.exe for batch labels and multi-line ^ continuations)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Treat PDFs and archives as binary
+*.pdf binary
+*.zip binary
